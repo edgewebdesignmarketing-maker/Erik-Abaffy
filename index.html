@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tesár [Mesto] | Abaffy – altánky, pergoly, terasy</title>
+  <meta name="description" content="Altánky, pergoly a drevené terasy v [Mesto] a okolí. Zavolajte nám, dohodneme si obhliadku a pošleme vám cenovú ponuku.">
+  <meta name="theme-color" content="#171310">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap">
+  <link rel="preload" as="image" href="images/hero.webp" imagesrcset="images/hero-1000.webp 1000w, images/hero.webp 1822w" imagesizes="100vw">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Abaffy",
+    "description": "Tesárstvo – altánky, pergoly a drevené terasy.",
+    "telephone": "[+421 9XX XXX XXX]",
+    "image": "images/hero.webp",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "[Mesto]",
+      "addressCountry": "SK"
+    },
+    "areaServed": "[Mesto a okolie do XX km]"
+  }
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="wordmark" href="./" aria-label="Abaffy – úvod">ABAFFY</a>
+      <!-- [PHONE] replace both the href and the visible number -->
+      <a class="header__phone" href="tel:+421000000000">[+421 9XX XXX XXX]</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero__media">
+        <!-- [HERO_PHOTO] drop the clean original into images/hero.webp + images/hero-1000.webp -->
+        <img
+          src="images/hero.webp"
+          srcset="images/hero-1000.webp 1000w, images/hero.webp 1822w"
+          sizes="100vw"
+          width="1822" height="1376"
+          alt="Drevený altánok s terasou, barom a letnou kuchyňou od Abaffy, osvetlený LED pásmi pod trámovým stropom"
+          fetchpriority="high" decoding="async">
+      </picture>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__title-block">
+          <p class="hero__eyebrow">Tesárstvo <span class="dot" aria-hidden="true"></span> [Mesto a okolie]</p>
+          <h1 class="hero__title" id="hero-title">ABAFFY<span class="sr-only"> – tesár, altánky, pergoly a terasy, [Mesto]</span></h1>
+        </div>
+
+        <div class="hero__foot">
+          <p class="hero__lead">
+            Altánky, pergoly a drevené terasy v&nbsp;[Mesto] a&nbsp;okolí – navrhneme, postavíme a&nbsp;ošetríme.
+            [Konkrétna výhoda, napr. obhliadka a&nbsp;cenová ponuka do 3&nbsp;dní.]
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary hero__call" href="tel:+421000000000">Zavolať <span aria-hidden="true">+</span></a>
+            <!-- [GALLERY_URL] link to their Facebook / Instagram album or a future gallery page -->
+            <a class="btn btn--ghost" href="#galeria">Galéria</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="callbar">
+    <a class="btn btn--primary btn--block" href="tel:+421000000000">Zavolať [+421 9XX XXX XXX]</a>
+  </div>
+
+</body>
+</html>
